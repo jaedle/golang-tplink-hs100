@@ -3,7 +3,7 @@ module github.com/jaedle/golang-tplink-hs100
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	github.com/pkg/errors v0.9.1
 )
