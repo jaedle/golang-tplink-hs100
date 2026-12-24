@@ -1,5 +1,9 @@
 # Library for tp-link HS100/HS110
 
+> [!WARNING]
+> **Deprecated:** this library is no longer maintained. Existing versions stay available, but there will be no fixes
+> or new releases.
+
 Yet another tp-link HS100 library for golang
 
 ## Badges
